@@ -1,0 +1,1466 @@
+[
+  {
+    "account_id": "amber-ridge-processing",
+    "health": "Watch",
+    "health_reason": "The pilot team is inexperienced, with the primary pilot still in the middle of RePL certification and the chief pilot still ramping up on operations.",
+    "renewal_status": "No immediate risk detected",
+    "top_risks": [
+      "The pilot team is inexperienced, with the primary pilot still in the middle of RePL certification and the chief pilot still ramping up on operations."
+    ],
+    "opportunities": [],
+    "next_actions": [
+      "Continue regular customer engagement."
+    ],
+    "stakeholder_summary": "Rob Thomas is the new primary account owner, replacing the departed Mitch.; Edward Throsby is the economic buyer and is ultimately responsible for security budget decisions.",
+    "usage_summary": "",
+    "evidence_ids": [],
+    "account_name": "Amber Ridge Processing",
+    "crm_account_id": "ACC-05610",
+    "arr": 3999.0,
+    "category": "newly-sold-onboarding",
+    "vertical": "Food Processing / Agribusiness",
+    "crm_health": "Healthy",
+    "crm_sentiment": "Neutral",
+    "tier": "Enterprise",
+    "cs_owner": "Unnati Patil",
+    "se_owner": "Rudrev Dave",
+    "evidence": [
+      {
+        "account_id": "amber-ridge-processing",
+        "evidence_type": "stakeholder",
+        "claim": "Rob Thomas is the new primary account owner, replacing the departed Mitch.",
+        "signal": "neutral",
+        "severity": null,
+        "source_file": "06_email_thread.md",
+        "source_date": null,
+        "source_type": "email",
+        "supporting_text": "CRM update is done — you're listed as primary owner as of this morning.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "amber-ridge-processing",
+        "evidence_type": "stakeholder",
+        "claim": "Edward Throsby is the economic buyer and is ultimately responsible for security budget decisions.",
+        "signal": "neutral",
+        "severity": null,
+        "source_file": "04_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "Economic buyer is Edward Throsby (Managing Director) but he's not involved day-to-day — Mack is fronting this for him. Worth remembering Edward is the one who ultimately needs to hear that the incident's closed and the new team is stable",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "amber-ridge-processing",
+        "evidence_type": "support",
+        "claim": "The landing incident was resolved following training on the dock lock-on confirmation step and implementation of a low-light checklist.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "06_email_thread.md",
+        "source_date": null,
+        "source_type": "email",
+        "supporting_text": "Charlie's flown three evening patrols since then with no issues, so from our side we're comfortable calling the clipping incident resolved.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "amber-ridge-processing",
+        "evidence_type": "risk",
+        "claim": "The pilot team is inexperienced, with the primary pilot still in the middle of RePL certification and the chief pilot still ramping up on operations.",
+        "signal": "negative",
+        "severity": "medium",
+        "source_file": "02_transcript_reonboarding_call.md",
+        "source_date": "2026-06-18",
+        "source_type": "transcript",
+        "supporting_text": "Charlie's still mid-way through his RePL certification, so for now I'm the only one who can legally fly unsupervised.",
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "account_id": "ashford-construction",
+    "health": "Watch",
+    "health_reason": "The project is currently pending a reference call with another customer to move forward.",
+    "renewal_status": "No immediate risk detected",
+    "top_risks": [
+      "The project is currently pending a reference call with another customer to move forward."
+    ],
+    "opportunities": [
+      "Ashford plans to scale security capability across 18+ docks if the pilot is successful."
+    ],
+    "next_actions": [
+      "Follow up on identified expansion or opportunity signals."
+    ],
+    "stakeholder_summary": "Blake Gruenewald is the site operations and IT lead and primary budget owner for the pilot project.; Marcus Pella, a site superintendent, has expressed interest in expanding the deployment beyond the initial pilot site.; Bradley Osei, a field technician, is assigned to own the sensor-side integration work.",
+    "usage_summary": "",
+    "evidence_ids": [],
+    "account_name": "Ashford Construction Group",
+    "crm_account_id": "ACC-01120",
+    "arr": 0.0,
+    "category": "pre-sale",
+    "vertical": "Construction",
+    "crm_health": "Healthy",
+    "crm_sentiment": "Neutral",
+    "tier": "Not yet assigned",
+    "cs_owner": "—",
+    "se_owner": "Farhan Qureshi",
+    "evidence": [
+      {
+        "account_id": "ashford-construction",
+        "evidence_type": "stakeholder",
+        "claim": "Blake Gruenewald is the site operations and IT lead and primary budget owner for the pilot project.",
+        "signal": "neutral",
+        "severity": null,
+        "source_file": "05_deal_and_pricing_notes.md",
+        "source_date": null,
+        "source_type": "deal",
+        "supporting_text": "Blake Gruenewald (Site Ops/IT Lead, budget owner)",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ashford-construction",
+        "evidence_type": "stakeholder",
+        "claim": "Marcus Pella, a site superintendent, has expressed interest in expanding the deployment beyond the initial pilot site.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "05_deal_and_pricing_notes.md",
+        "source_date": null,
+        "source_type": "deal",
+        "supporting_text": "Marcus Pella (Site Superintendent, flagged multi-site interest)",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ashford-construction",
+        "evidence_type": "stakeholder",
+        "claim": "Bradley Osei, a field technician, is assigned to own the sensor-side integration work.",
+        "signal": "neutral",
+        "severity": null,
+        "source_file": "05_deal_and_pricing_notes.md",
+        "source_date": null,
+        "source_type": "deal",
+        "supporting_text": "Bradley Osei (Field Technician, would own the sensor-side integration work day to day)",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ashford-construction",
+        "evidence_type": "opportunity",
+        "claim": "Ashford plans to scale security capability across 18+ docks if the pilot is successful.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "05_deal_and_pricing_notes.md",
+        "source_date": null,
+        "source_type": "deal",
+        "supporting_text": "Stated future intent if pilot succeeds: 18+ docks with security capability across most active job sites",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ashford-construction",
+        "evidence_type": "commercial",
+        "claim": "The customer has approved the pilot pricing of $14,499.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "05_deal_and_pricing_notes.md",
+        "source_date": null,
+        "source_type": "deal",
+        "supporting_text": "Ashford's leadership signed off on the $14,499 v3 number itself — pricing is no longer the blocker.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ashford-construction",
+        "evidence_type": "product",
+        "claim": "The pilot integration is technically feasible using existing networked sensor platforms.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "05_deal_and_pricing_notes.md",
+        "source_date": null,
+        "source_type": "deal",
+        "supporting_text": "Confirmed webhook-based integration with Ashford's existing sensor platform is feasible; no new camera hardware needed",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ashford-construction",
+        "evidence_type": "risk",
+        "claim": "The project is currently pending a reference call with another customer to move forward.",
+        "signal": "negative",
+        "severity": "medium",
+        "source_file": "05_deal_and_pricing_notes.md",
+        "source_date": null,
+        "source_type": "deal",
+        "supporting_text": "Blake is tentatively targeting a kickoff window of 4–6 weeks out, contingent on getting a reference call with another construction customer who ran the remote-only implementation path first",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ashford-construction",
+        "evidence_type": "relationship",
+        "claim": "The customer's IT team must verify network firewall settings before finalizing the project timeline.",
+        "signal": "neutral",
+        "severity": "low",
+        "source_file": "04_email_pricing_followup.md",
+        "source_date": null,
+        "source_type": "email",
+        "supporting_text": "Bradley talked to our IT guy (Renner) about the network side and they think we're fine on the static IP question you raised on your walkthrough call, but he's going to send you the firewall summary directly this week so you can sanity-check it before we commit to dates.",
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "account_id": "camborne-constabulary",
+    "health": "At Risk",
+    "health_reason": "The forensics unit has raised immediate technical questions regarding Axon Evidence compatibility, flagging a potential go-live risk.",
+    "renewal_status": "Attention required",
+    "top_risks": [
+      "Records-management policy amendment requires DPO and legal services review, potentially delaying go-live by 4-6 weeks.",
+      "Proposed dock installation site may require planning consent due to the building's heritage listing.",
+      "The forensics unit has raised immediate technical questions regarding Axon Evidence compatibility, flagging a potential go-live risk.",
+      "The customer indicated slow internal communication following contract signature, delaying the onboarding kickoff."
+    ],
+    "opportunities": [
+      "Neighboring police forces are evaluating similar drone programs, providing a potential reference story opportunity."
+    ],
+    "next_actions": [
+      "Address the highest-severity customer risk.",
+      "Follow up on identified expansion or opportunity signals."
+    ],
+    "stakeholder_summary": "Inspector Grace Pentreath is the designated operational point of contact for flight operations.",
+    "usage_summary": "",
+    "evidence_ids": [],
+    "account_name": "Camborne Constabulary",
+    "crm_account_id": "ACC-07740",
+    "arr": 3999.0,
+    "category": "newly-sold-onboarding",
+    "vertical": "Public Safety",
+    "crm_health": "Healthy",
+    "crm_sentiment": "Positive (from sales cycle)",
+    "tier": "Enterprise",
+    "cs_owner": "Jordan Ashby",
+    "se_owner": "Farhan Qureshi",
+    "evidence": [
+      {
+        "account_id": "camborne-constabulary",
+        "evidence_type": "stakeholder",
+        "claim": "Inspector Grace Pentreath is the designated operational point of contact for flight operations.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "02_email_thread_post_signature.md",
+        "source_date": null,
+        "source_type": "email",
+        "supporting_text": "I've now confirmed the operational contact is Inspector Grace Pentreath — I'll cc her on future correspondence",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "camborne-constabulary",
+        "evidence_type": "risk",
+        "claim": "Records-management policy amendment requires DPO and legal services review, potentially delaying go-live by 4-6 weeks.",
+        "signal": "negative",
+        "severity": "medium",
+        "source_file": "03_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "records-management policy needs a DPO + legal services amendment to cover drone footage/evidentiary handling, Whitfield's estimate is 4-6 weeks, could slip if legal wants chain-of-custody language reviewed",
+        "confidence": 0.95
+      },
+      {
+        "account_id": "camborne-constabulary",
+        "evidence_type": "risk",
+        "claim": "Proposed dock installation site may require planning consent due to the building's heritage listing.",
+        "signal": "negative",
+        "severity": "medium",
+        "source_file": "03_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "preferred dock site is at the main response hub, which has a Grade II listed frontage — may need council planning consent depending on exactly where on the building it goes.",
+        "confidence": 0.9
+      },
+      {
+        "account_id": "camborne-constabulary",
+        "evidence_type": "product",
+        "claim": "The customer's digital evidence management system is Axon Evidence, requiring integration for evidential data workflows.",
+        "signal": "neutral",
+        "severity": null,
+        "source_file": "06_call_transcript_deployment_siting.md",
+        "source_date": "2026-06-16",
+        "source_type": "transcript",
+        "supporting_text": "It's Axon Evidence.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "camborne-constabulary",
+        "evidence_type": "risk",
+        "claim": "The forensics unit has raised immediate technical questions regarding Axon Evidence compatibility, flagging a potential go-live risk.",
+        "signal": "negative",
+        "severity": "high",
+        "source_file": "03_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "Forensics unit already asking hard questions about Axon Evidence export compatibility, faster than I expected. Good sign on engagement, but flag as a real go-live risk if we don't have a clean answer",
+        "confidence": 0.95
+      },
+      {
+        "account_id": "camborne-constabulary",
+        "evidence_type": "opportunity",
+        "claim": "Neighboring police forces are evaluating similar drone programs, providing a potential reference story opportunity.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "03_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "Whitfield mentioned offhand that a couple neighboring forces are looking at similar programs. Could be nothing, could be worth a light-touch follow-up once Camborne's actually live, so we have a real reference story instead of a vague mention.",
+        "confidence": 0.7
+      },
+      {
+        "account_id": "camborne-constabulary",
+        "evidence_type": "relationship",
+        "claim": "The customer indicated slow internal communication following contract signature, delaying the onboarding kickoff.",
+        "signal": "negative",
+        "severity": "low",
+        "source_file": "02_email_thread_post_signature.md",
+        "source_date": null,
+        "source_type": "email",
+        "supporting_text": "apologies for the slow reply, this landed in a busy week.",
+        "confidence": 0.9
+      }
+    ]
+  },
+  {
+    "account_id": "coastline-transit",
+    "health": "At Risk",
+    "health_reason": "Cockpit 3.0 adoption is blocked by the absence of AMSL telemetry data in the telemetry view.",
+    "renewal_status": "Attention required",
+    "top_risks": [
+      "Cockpit 3.0 adoption is blocked by the absence of AMSL telemetry data in the telemetry view.",
+      "Cockpit 3.0 log export is incompatible with existing internal QA intake scripts.",
+      "Past dock registration failures lacked clear error messaging, necessitating manual troubleshooting.",
+      "The account manages ten separate subscription plans with different anniversary dates."
+    ],
+    "opportunities": [],
+    "next_actions": [
+      "Address the highest-severity customer risk."
+    ],
+    "stakeholder_summary": "Isaac from the operator/coach team acts as a champion driving day-to-day usage and provides positive feedback.",
+    "usage_summary": "",
+    "evidence_ids": [],
+    "account_name": "Coastline Transit Authority",
+    "crm_account_id": "ACC-02905",
+    "arr": 32790.0,
+    "category": "renewal-focused",
+    "vertical": "Public Transport / Transit Infrastructure",
+    "crm_health": "Healthy",
+    "crm_sentiment": "Neutral",
+    "tier": "Enterprise",
+    "cs_owner": "Neel Okafor",
+    "se_owner": "Rudrev Dave",
+    "evidence": [
+      {
+        "account_id": "coastline-transit",
+        "evidence_type": "product",
+        "claim": "Cockpit 3.0 adoption is blocked by the absence of AMSL telemetry data in the telemetry view.",
+        "signal": "negative",
+        "severity": "high",
+        "source_file": "02_transcript_cockpit_gap_call.md",
+        "source_date": "2026-06-18",
+        "source_type": "transcript",
+        "supporting_text": "Not displayed at all in the default telemetry strip. I went looking for it in the panel customization options too, in case it was just buried, but it's genuinely not an available field to add.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "coastline-transit",
+        "evidence_type": "product",
+        "claim": "Cockpit 3.0 log export is incompatible with existing internal QA intake scripts.",
+        "signal": "negative",
+        "severity": "high",
+        "source_file": "02_transcript_cockpit_gap_call.md",
+        "source_date": "2026-06-18",
+        "source_type": "transcript",
+        "supporting_text": "In 3.0 the export is structured differently and our QA intake script chokes on it.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "coastline-transit",
+        "evidence_type": "usage",
+        "claim": "The customer utilizes docks daily for rail corridor sweeps and bridge inspections.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "06_transcript_isaac_operations.md",
+        "source_date": "2026-07-09",
+        "source_type": "transcript",
+        "supporting_text": "My team's using the docks daily now for the rail corridor sweeps. It's a night-and-day difference from where we were",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "coastline-transit",
+        "evidence_type": "support",
+        "claim": "Past dock registration failures lacked clear error messaging, necessitating manual troubleshooting.",
+        "signal": "negative",
+        "severity": "low",
+        "source_file": "04_support_tickets.md",
+        "source_date": null,
+        "source_type": "tickets",
+        "supporting_text": "No error message was surfaced to the customer — they only diagnosed it through back-and-forth troubleshooting with FlytBase. Fixed procedurally; flagged internally as a product UX gap",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "coastline-transit",
+        "evidence_type": "commercial",
+        "claim": "The account manages ten separate subscription plans with different anniversary dates.",
+        "signal": "negative",
+        "severity": "low",
+        "source_file": "07_transcript_renewal_procurement_call.md",
+        "source_date": "2026-08-05",
+        "source_type": "transcript",
+        "supporting_text": "We've got ten separate dock and plan subscriptions on different terms at this point, it's honestly hard for me to track them all on our end without your list.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "coastline-transit",
+        "evidence_type": "stakeholder",
+        "claim": "Isaac from the operator/coach team acts as a champion driving day-to-day usage and provides positive feedback.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "09_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "Isaac sits within Tom's team, hands-on operator, tagged CRM champion — drives day-to-day usage and is positive on the product.",
+        "confidence": 0.9
+      }
+    ]
+  },
+  {
+    "account_id": "falcon-point-security",
+    "health": "At Risk",
+    "health_reason": "The customer will not renew their contract due to a corporate-level vendor consolidation mandate following an acquisition by Ridgeline Protective Group.",
+    "renewal_status": "Attention required",
+    "top_risks": [
+      "The customer will not renew their contract due to a corporate-level vendor consolidation mandate following an acquisition by Ridgeline Protective Group."
+    ],
+    "opportunities": [],
+    "next_actions": [
+      "Address the highest-severity customer risk."
+    ],
+    "stakeholder_summary": "Kyle serves as the primary contact and manages all vendor relationships for Falcon Point Security.",
+    "usage_summary": "",
+    "evidence_ids": [],
+    "account_name": "Falcon Point Security",
+    "crm_account_id": "ACC-03612",
+    "arr": 3999.0,
+    "category": "churned",
+    "vertical": "Security",
+    "crm_health": "Healthy",
+    "crm_sentiment": "Positive",
+    "tier": "Enterprise",
+    "cs_owner": "Deep Malhotra / Nivedita Huple",
+    "se_owner": "Pranjal Suyal",
+    "evidence": [
+      {
+        "account_id": "falcon-point-security",
+        "evidence_type": "stakeholder",
+        "claim": "Kyle serves as the primary contact and manages all vendor relationships for Falcon Point Security.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "02_transcript_negotiations_update_call.md",
+        "source_date": "2026-05-18",
+        "source_type": "transcript",
+        "supporting_text": "I handle basically all the vendor relationships myself, so you'll keep hearing from me primarily.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "falcon-point-security",
+        "evidence_type": "sentiment",
+        "claim": "The customer expressed satisfaction with the platform's stability and performance.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "02_transcript_negotiations_update_call.md",
+        "source_date": "2026-05-18",
+        "source_type": "transcript",
+        "supporting_text": "The system itself hasn't given us any headaches, which is honestly the best thing I can say about a piece of infrastructure.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "falcon-point-security",
+        "evidence_type": "usage",
+        "claim": "The customer uses a manual trigger workflow and does not require autonomous drone features.",
+        "signal": "neutral",
+        "severity": null,
+        "source_file": "02_transcript_negotiations_update_call.md",
+        "source_date": "2026-05-18",
+        "source_type": "transcript",
+        "supporting_text": "I know you guys have the autonomous triggering option, but honestly the manual step is a feature for us, not a bug",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "falcon-point-security",
+        "evidence_type": "renewal",
+        "claim": "The customer will not renew their contract due to a corporate-level vendor consolidation mandate following an acquisition by Ridgeline Protective Group.",
+        "signal": "negative",
+        "severity": "high",
+        "source_file": "04_email_non_renewal_confirmation.md",
+        "source_date": null,
+        "source_type": "email",
+        "supporting_text": "Falcon Point Security was acquired by Ridgeline Protective Group last month and is being migrated onto Ridgeline's existing group-wide drone-ops master agreement as part of standard integration procedure.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "falcon-point-security",
+        "evidence_type": "usage",
+        "claim": "The customer has 8 of 20 licensed docks currently active, with the remaining 12 waiting on new customer deals.",
+        "signal": "neutral",
+        "severity": null,
+        "source_file": "02_transcript_negotiations_update_call.md",
+        "source_date": "2026-05-18",
+        "source_type": "transcript",
+        "supporting_text": "Eight. The other twelve are basically waiting on me to land the client before I turn them on.",
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "account_id": "meridian-energy",
+    "health": "Watch",
+    "health_reason": "The account operates under a limited-access security tier which requires an IT review for full site-wide approval.",
+    "renewal_status": "No immediate risk detected",
+    "top_risks": [
+      "The account operates under a limited-access security tier which requires an IT review for full site-wide approval.",
+      "Meridian Energy intends to include incumbent providers Cansite Aerial and SkyEdge Inspection in the upcoming tender.",
+      "The site requires additional configuration to route wind-hold notifications to on-shift leads."
+    ],
+    "opportunities": [
+      "Meridian Energy is considering mandating FlytBase across their North American robotics framework."
+    ],
+    "next_actions": [
+      "Follow up on identified expansion or opportunity signals."
+    ],
+    "stakeholder_summary": "Ross Doak is the champion for FlytBase within Meridian Energy.",
+    "usage_summary": "",
+    "evidence_ids": [],
+    "account_name": "Meridian Energy Corp",
+    "crm_account_id": "ACC-05820",
+    "arr": 9600.0,
+    "category": "established",
+    "vertical": "Oil & Gas",
+    "crm_health": "Healthy",
+    "crm_sentiment": "Positive",
+    "tier": "Enterprise",
+    "cs_owner": "Devon Achebe",
+    "se_owner": "Rhea Kapoor",
+    "evidence": [
+      {
+        "account_id": "meridian-energy",
+        "evidence_type": "stakeholder",
+        "claim": "Ross Doak is the champion for FlytBase within Meridian Energy.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "01_account_profile.md",
+        "source_date": null,
+        "source_type": "profile",
+        "supporting_text": "Champion (tagged in CRM)   | Ross Doak (VP, Robotics & Autonomy Program)",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "meridian-energy",
+        "evidence_type": "product",
+        "claim": "The Polaris site has fully replaced manual inspections with the FlytBase dock.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "03_transcript_competitive_displacement_call.md",
+        "source_date": "2026-05-28",
+        "source_type": "transcript",
+        "supporting_text": "I can tell you operationally the FlytBase dock has fully replaced what we used to pay the incumbent to do manually at this site. We haven't run a manual inspection here in about four months.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "meridian-energy",
+        "evidence_type": "risk",
+        "claim": "The account operates under a limited-access security tier which requires an IT review for full site-wide approval.",
+        "signal": "negative",
+        "severity": "medium",
+        "source_file": "03_transcript_competitive_displacement_call.md",
+        "source_date": "2026-05-28",
+        "source_type": "transcript",
+        "supporting_text": "right now we're technically only cleared under a limited access tier internally. Do you know what it actually takes to get to full site-wide approval?",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "meridian-energy",
+        "evidence_type": "opportunity",
+        "claim": "Meridian Energy is considering mandating FlytBase across their North American robotics framework.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "02_transcript_tender_scope_call.md",
+        "source_date": "2026-05-04",
+        "source_type": "transcript",
+        "supporting_text": "where we might end up mandating FlytBase within our framework agreement to manage that bigger piece, rather than treating it site by site.",
+        "confidence": 0.8
+      },
+      {
+        "account_id": "meridian-energy",
+        "evidence_type": "competitive",
+        "claim": "Meridian Energy intends to include incumbent providers Cansite Aerial and SkyEdge Inspection in the upcoming tender.",
+        "signal": "negative",
+        "severity": "medium",
+        "source_file": "03_transcript_competitive_displacement_call.md",
+        "source_date": "2026-05-28",
+        "source_type": "transcript",
+        "supporting_text": "So the two incumbent providers we use elsewhere — Cansite Aerial and SkyEdge Inspection — I assume they'll be part of this tender too?",
+        "confidence": 0.9
+      },
+      {
+        "account_id": "meridian-energy",
+        "evidence_type": "commercial",
+        "claim": "Meridian Energy has launched a formal tender process that requires qualification documentation within 10 business days.",
+        "signal": "neutral",
+        "severity": null,
+        "source_file": "06_email_tender_paperwork_thread.md",
+        "source_date": null,
+        "source_type": "email",
+        "supporting_text": "the tender has formally launched on our end as of this morning. I need the following from FlytBase within 10 business days to keep you in the process",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "meridian-energy",
+        "evidence_type": "relationship",
+        "claim": "FlytBase assigned a consistent SE to improve account consistency.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "02_transcript_tender_scope_call.md",
+        "source_date": "2026-05-04",
+        "source_type": "transcript",
+        "supporting_text": "Rhea's going to be your primary SE contact going forward instead of rotating between a couple of us, just so you've got one consistent technical voice on the account.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "meridian-energy",
+        "evidence_type": "product",
+        "claim": "The site requires additional configuration to route wind-hold notifications to on-shift leads.",
+        "signal": "negative",
+        "severity": "low",
+        "source_file": "04_transcript_polaris_ops_walkthrough.md",
+        "source_date": "2026-06-19",
+        "source_type": "transcript",
+        "supporting_text": "the notification goes to my ops inbox but not to the shift lead's phone directly, so sometimes nobody sees it until the shift check-in.",
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "account_id": "northline-grid",
+    "health": "At Risk",
+    "health_reason": "Internal discussions regarding Chinese-made hardware pose a potential threat to the ongoing inspection program.",
+    "renewal_status": "Attention required",
+    "top_risks": [
+      "Internal discussions regarding Chinese-made hardware pose a potential threat to the ongoing inspection program."
+    ],
+    "opportunities": [
+      "The customer is scoping the expansion of the FlytBase setup to two additional substations in the eastern corridor."
+    ],
+    "next_actions": [
+      "Address the highest-severity customer risk.",
+      "Follow up on identified expansion or opportunity signals."
+    ],
+    "stakeholder_summary": "Anders Vik is a key security and procurement stakeholder actively engaged in hardware-sourcing policy discussions.",
+    "usage_summary": "",
+    "evidence_ids": [],
+    "account_name": "Northline Grid Authority",
+    "crm_account_id": "ACC-04471",
+    "arr": 61400.0,
+    "category": "renewal-focused",
+    "vertical": "Utilities / Critical Infrastructure",
+    "crm_health": "Healthy",
+    "crm_sentiment": "Positive",
+    "tier": "Enterprise",
+    "cs_owner": "Priya Nandakumar",
+    "se_owner": "Marcus Oyelaran",
+    "evidence": [
+      {
+        "account_id": "northline-grid",
+        "evidence_type": "product",
+        "claim": "The customer reported that the gauge-reading missions on transmission towers are consistent following a heading calculation fix.",
+        "signal": "positive",
+        "severity": "low",
+        "source_file": "02_transcript_hardware_review_call.md",
+        "source_date": "2026-07-24",
+        "source_type": "transcript",
+        "supporting_text": "The gauge-reading missions on the transmission towers have been the most consistent piece — no misfires since the heading fix went in.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "northline-grid",
+        "evidence_type": "risk",
+        "claim": "Internal discussions regarding Chinese-made hardware pose a potential threat to the ongoing inspection program.",
+        "signal": "negative",
+        "severity": "high",
+        "source_file": "07_later_email_thread.md",
+        "source_date": null,
+        "source_type": "email",
+        "supporting_text": "There's now a formal recommendation under discussion to require all critical-infrastructure vendors to submit a non-Chinese-hardware transition plan within 12 months, regardless of current performance satisfaction.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "northline-grid",
+        "evidence_type": "stakeholder",
+        "claim": "Anders Vik is a key security and procurement stakeholder actively engaged in hardware-sourcing policy discussions.",
+        "signal": "neutral",
+        "severity": null,
+        "source_file": "06_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "Anders Vik (their security/procurement lead) has started joining calls. He wasn't on our radar before. Sounds like there's a recurring internal fight about DJI/Chinese-made hardware being used in critical infrastructure.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "northline-grid",
+        "evidence_type": "relationship",
+        "claim": "The customer prefers to maintain the current hardware setup as there is no mature alternative.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "02_transcript_hardware_review_call.md",
+        "source_date": "2026-07-24",
+        "source_type": "transcript",
+        "supporting_text": "We don't want to walk away from the current setup — replacing it would put the whole inspection program back a couple of years, and honestly there isn't a mature alternative hardware line we'd trust more right now.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "northline-grid",
+        "evidence_type": "opportunity",
+        "claim": "The customer is scoping the expansion of the FlytBase setup to two additional substations in the eastern corridor.",
+        "signal": "positive",
+        "severity": "medium",
+        "source_file": "02_transcript_hardware_review_call.md",
+        "source_date": "2026-07-24",
+        "source_type": "transcript",
+        "supporting_text": "corporate asked me last week whether we could stand up the same setup at two more substations in the eastern corridor. Nothing formal yet, they just asked me to scope it.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "northline-grid",
+        "evidence_type": "support",
+        "claim": "Two support tickets in the last 90 days were resolved within SLA with no recurrence.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "06_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "2 tickets in the last 90 days, both resolved within SLA — the heading-calculation (-180/180) bug and a Dock Gen2 connectivity drop after a firmware push. No open tickets, no recurrence on either.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "northline-grid",
+        "evidence_type": "usage",
+        "claim": "Automated patrol routes have significantly reduced manual labor requirements for fence line inspections.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "03_transcript_mission_planning_feedback.md",
+        "source_date": "2026-06-28",
+        "source_type": "transcript",
+        "supporting_text": "the automated patrol route has genuinely cut our manual walk-down time on that fence line to close to nothing.",
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "account_id": "pinnacle-venue-group",
+    "health": "At Risk",
+    "health_reason": "The account is 34 days past the renewal date with no payment or cancellation communication.",
+    "renewal_status": "Attention required",
+    "top_risks": [
+      "The account is 34 days past the renewal date with no payment or cancellation communication.",
+      "Usage of the platform has ceased entirely for over 60 days.",
+      "Pinnacle Venue Group's front desk reported that Danny Ruiz's extension is being reassigned."
+    ],
+    "opportunities": [],
+    "next_actions": [
+      "Address the highest-severity customer risk."
+    ],
+    "stakeholder_summary": "Pinnacle Venue Group's front desk reported that Danny Ruiz's extension is being reassigned.",
+    "usage_summary": "",
+    "evidence_ids": [],
+    "account_name": "Pinnacle Venue Group",
+    "crm_account_id": "ACC-04982",
+    "arr": 19995.0,
+    "category": "renewal-focused",
+    "vertical": "Sports & Broadcasting",
+    "crm_health": "Healthy",
+    "crm_sentiment": "Neutral",
+    "tier": "Enterprise",
+    "cs_owner": "Marcus Oyelaran",
+    "se_owner": "Callum Reyes",
+    "evidence": [
+      {
+        "account_id": "pinnacle-venue-group",
+        "evidence_type": "renewal",
+        "claim": "The account is 34 days past the renewal date with no payment or cancellation communication.",
+        "signal": "negative",
+        "severity": "high",
+        "source_file": "03_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "Renewal status: date passed 34 days ago. No payment, no cancellation — just silence.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "pinnacle-venue-group",
+        "evidence_type": "usage",
+        "claim": "Usage of the platform has ceased entirely for over 60 days.",
+        "signal": "negative",
+        "severity": "high",
+        "source_file": "03_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "Usage: nothing recorded in 60+ days — predates the missed renewal, so whatever's going on with Danny (or the venue) started before the money conversation even came up.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "pinnacle-venue-group",
+        "evidence_type": "stakeholder",
+        "claim": "Pinnacle Venue Group's front desk reported that Danny Ruiz's extension is being reassigned.",
+        "signal": "negative",
+        "severity": "medium",
+        "source_file": "02_email_outreach_attempts.md",
+        "source_date": null,
+        "source_type": "email",
+        "supporting_text": "Called Pinnacle's front desk line and asked to be routed to Danny Ruiz's extension; was told the line was \"being reassigned\" and offered a general voicemail box instead of a live transfer.",
+        "confidence": 0.9
+      },
+      {
+        "account_id": "pinnacle-venue-group",
+        "evidence_type": "relationship",
+        "claim": "Carla Ibsen, Venue Security Director, has requested to be directly involved in security-program discussions.",
+        "signal": "positive",
+        "severity": "low",
+        "source_file": "05_call_transcript_carla_ibsen_security_review.md",
+        "source_date": "2026-04-10",
+        "source_type": "transcript",
+        "supporting_text": "And Marcus — feel free to loop me in more going forward, not just for the big stuff. Danny's great but I'd rather hear things directly when it's relevant to my side.",
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "account_id": "ravel-systems",
+    "health": "Watch",
+    "health_reason": "The subscription lapsed after the customer requested more time to decide on renewal due to project delays.",
+    "renewal_status": "No immediate risk detected",
+    "top_risks": [
+      "The subscription lapsed after the customer requested more time to decide on renewal due to project delays.",
+      "Internal staff noted the account was low-touch with no formal onboarding or success plan."
+    ],
+    "opportunities": [
+      "The customer expressed interest in adding a second dock for a potential new site."
+    ],
+    "next_actions": [
+      "Follow up on identified expansion or opportunity signals."
+    ],
+    "stakeholder_summary": "Shlomo Peretz is the primary contact and owner/principal at Ravel Systems.",
+    "usage_summary": "",
+    "evidence_ids": [],
+    "account_name": "Ravel Systems",
+    "crm_account_id": "ACC-00812",
+    "arr": 999.0,
+    "category": "churned",
+    "vertical": "Security",
+    "crm_health": "At Risk → Churned",
+    "crm_sentiment": "— (never logged)",
+    "tier": "Pro",
+    "cs_owner": "Deepa Anand",
+    "se_owner": "Ravi Krishnan",
+    "evidence": [
+      {
+        "account_id": "ravel-systems",
+        "evidence_type": "stakeholder",
+        "claim": "Shlomo Peretz is the primary contact and owner/principal at Ravel Systems.",
+        "signal": "neutral",
+        "severity": null,
+        "source_file": "04_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "Primary contact throughout has been Shlomo Peretz, Owner/Principal at Ravel — effectively the only contact we ever had.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ravel-systems",
+        "evidence_type": "opportunity",
+        "claim": "The customer expressed interest in adding a second dock for a potential new site.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "02_call_transcript_checkin.md",
+        "source_date": "2026-02-11",
+        "source_type": "transcript",
+        "supporting_text": "Actually — separately, I wanted to mention, we're looking at a second site up north for a different client. Bigger property, would probably need its own dock.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ravel-systems",
+        "evidence_type": "usage",
+        "claim": "The customer reported infrequent use of the platform's reporting features.",
+        "signal": "neutral",
+        "severity": null,
+        "source_file": "02_call_transcript_checkin.md",
+        "source_date": "2026-02-11",
+        "source_type": "transcript",
+        "supporting_text": "Honestly we don't use it as much as we probably should. It's mostly my ops guy checking it, I don't look at it myself unless the client specifically asks for footage.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ravel-systems",
+        "evidence_type": "renewal",
+        "claim": "The subscription lapsed after the customer requested more time to decide on renewal due to project delays.",
+        "signal": "negative",
+        "severity": "medium",
+        "source_file": "03_email_thread_lapse.md",
+        "source_date": null,
+        "source_type": "email",
+        "supporting_text": "the north site got delayed, not cancelled, just delayed. I still want to move on this, just can't commit to exact timing right now. Can we revisit in a few weeks once I have more clarity?",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ravel-systems",
+        "evidence_type": "support",
+        "claim": "No support tickets were ever filed by the customer during the account lifecycle.",
+        "signal": "neutral",
+        "severity": null,
+        "source_file": "04_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "No support tickets ever filed.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ravel-systems",
+        "evidence_type": "relationship",
+        "claim": "Internal staff noted the account was low-touch with no formal onboarding or success plan.",
+        "signal": "negative",
+        "severity": "low",
+        "source_file": "04_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "Account was low-touch from day one — single dock, entry-tier Pro plan, no onboarding call on record, no formal success plan, no adoption check-ins logged before the one we finally did.",
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "account_id": "ridgemont-polymers",
+    "health": "At Risk",
+    "health_reason": "The capability to perform rail car stencil OCR via drone has not yet been built or validated by FlytBase.",
+    "renewal_status": "Attention required",
+    "top_risks": [
+      "The capability to perform rail car stencil OCR via drone has not yet been built or validated by FlytBase.",
+      "Ridgemont previously experienced a failed pilot with another vendor for a fixed-camera OCR system due to poor accuracy.",
+      "Yard sites have power and connectivity constraints at the edges that may impact hardware deployment.",
+      "Budget constraints prevent significant investment until the next cycle in Q4."
+    ],
+    "opportunities": [
+      "The Beaumont facility is being targeted for an initial 3 to 6-month proof-of-concept."
+    ],
+    "next_actions": [
+      "Address the highest-severity customer risk.",
+      "Follow up on identified expansion or opportunity signals."
+    ],
+    "stakeholder_summary": "Wade Ward acts as the champion for the drone-based rail car inspection project.; Richmond Wohlhueter is the economic buyer for potential multi-yard rollouts and capital investments.",
+    "usage_summary": "",
+    "evidence_ids": [],
+    "account_name": "Ridgemont Polymers",
+    "crm_account_id": "ACC-06210",
+    "arr": 0.0,
+    "category": "pre-sale",
+    "vertical": "Industrial / Rail Logistics",
+    "crm_health": "—",
+    "crm_sentiment": "Neutral",
+    "tier": "Enterprise (proposed)",
+    "cs_owner": "—",
+    "se_owner": "Deep Malhotra",
+    "evidence": [
+      {
+        "account_id": "ridgemont-polymers",
+        "evidence_type": "stakeholder",
+        "claim": "Wade Ward acts as the champion for the drone-based rail car inspection project.",
+        "signal": "positive",
+        "severity": "low",
+        "source_file": "02_transcript_ocr_scoping_call.md",
+        "source_date": "2026-05-11",
+        "source_type": "transcript",
+        "supporting_text": "I run yard operations at our polymers division — three sites, all rail-served. My job is basically making sure railcars move through the yard efficiently and that our yard management system reflects reality.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ridgemont-polymers",
+        "evidence_type": "stakeholder",
+        "claim": "Richmond Wohlhueter is the economic buyer for potential multi-yard rollouts and capital investments.",
+        "signal": "neutral",
+        "severity": null,
+        "source_file": "03_transcript_yard_ops_followup.md",
+        "source_date": "2026-05-19",
+        "source_type": "transcript",
+        "supporting_text": "I run supply chain for US/Canada customer service here, so anything that touches budget or a multi-yard rollout eventually lands on my desk.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ridgemont-polymers",
+        "evidence_type": "product",
+        "claim": "The capability to perform rail car stencil OCR via drone has not yet been built or validated by FlytBase.",
+        "signal": "negative",
+        "severity": "high",
+        "source_file": "03_transcript_yard_ops_followup.md",
+        "source_date": "2026-05-19",
+        "source_type": "transcript",
+        "supporting_text": "stencil reads on railcars, in a yard, from a dock-launched drone, at the accuracy you'd need to trust it operationally — that specific combination hasn't been built and validated yet.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ridgemont-polymers",
+        "evidence_type": "competitive",
+        "claim": "Ridgemont previously experienced a failed pilot with another vendor for a fixed-camera OCR system due to poor accuracy.",
+        "signal": "negative",
+        "severity": "medium",
+        "source_file": "04_email_thread_poc_scope.md",
+        "source_date": null,
+        "source_type": "email",
+        "supporting_text": "we had a vendor two years ago propose something adjacent (a fixed-camera OCR system, not drone-based) for the same use case, and it stalled out mid-pilot when their accuracy numbers didn't hold up outside a demo environment.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ridgemont-polymers",
+        "evidence_type": "risk",
+        "claim": "Yard sites have power and connectivity constraints at the edges that may impact hardware deployment.",
+        "signal": "negative",
+        "severity": "medium",
+        "source_file": "03_transcript_yard_ops_followup.md",
+        "source_date": "2026-05-19",
+        "source_type": "transcript",
+        "supporting_text": "Our yards aren't glamorous — a lot of them don't have great connectivity at the edges, that's actually part of why the manual RFID process exists in the first place, nobody trusted a wireless system to hold up out there reliably.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ridgemont-polymers",
+        "evidence_type": "commercial",
+        "claim": "Budget constraints prevent significant investment until the next cycle in Q4.",
+        "signal": "negative",
+        "severity": "medium",
+        "source_file": "04_email_thread_poc_scope.md",
+        "source_date": null,
+        "source_type": "email",
+        "supporting_text": "we're mid-year on our yard automation budget cycle, so if this needs new budget rather than reallocation, realistically it's not moving until the next cycle opens in Q4.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "ridgemont-polymers",
+        "evidence_type": "opportunity",
+        "claim": "The Beaumont facility is being targeted for an initial 3 to 6-month proof-of-concept.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "04_email_thread_poc_scope.md",
+        "source_date": null,
+        "source_type": "email",
+        "supporting_text": "Beaumont facility, which is the one Wade and I want to propose as the POC site (smallest of our three yards, easiest to control variables).",
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "account_id": "swiftline-logistics",
+    "health": "At Risk",
+    "health_reason": "FlytBase does not currently support drone package delivery as it is not a part of their product offering.",
+    "renewal_status": "Attention required",
+    "top_risks": [
+      "FlytBase does not currently support drone package delivery as it is not a part of their product offering."
+    ],
+    "opportunities": [
+      "Swiftline Logistics is interested in using the FlytBase platform for automated perimeter security at their sorting hubs due to recent security incidents.",
+      "Rhea Kapoor is working on a proposal for Swiftline's board regarding automated perimeter monitoring at their hub."
+    ],
+    "next_actions": [
+      "Address the highest-severity customer risk.",
+      "Follow up on identified expansion or opportunity signals."
+    ],
+    "stakeholder_summary": "The new Director of Operations, J. Farrow, is actively pushing for the adoption of automated perimeter monitoring.",
+    "usage_summary": "",
+    "evidence_ids": [],
+    "account_name": "Swiftline Logistics",
+    "crm_account_id": "ACC-09330",
+    "arr": 0.0,
+    "category": "pre-sale",
+    "vertical": "Logistics / Last-Mile Delivery",
+    "crm_health": "—",
+    "crm_sentiment": "Neutral",
+    "tier": "—",
+    "cs_owner": "—",
+    "se_owner": "Rhea Kapoor",
+    "evidence": [
+      {
+        "account_id": "swiftline-logistics",
+        "evidence_type": "product",
+        "claim": "FlytBase does not currently support drone package delivery as it is not a part of their product offering.",
+        "signal": "negative",
+        "severity": "high",
+        "source_file": "03_transcript_ops_scoping_call.md",
+        "source_date": "2026-05-12",
+        "source_type": "transcript",
+        "supporting_text": "I'll be upfront: FlytBase's platform today is built around autonomous docked drones for things like site surveillance, perimeter security, infrastructure and facility inspection — not payload delivery to an end customer's doorstep. We don't have a delivery product.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "swiftline-logistics",
+        "evidence_type": "opportunity",
+        "claim": "Swiftline Logistics is interested in using the FlytBase platform for automated perimeter security at their sorting hubs due to recent security incidents.",
+        "signal": "positive",
+        "severity": "medium",
+        "source_file": "06_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "Status shift: weeks later, inbound urgency call — a manual-patrol miss led to a trailer break-in and a delayed client shipment, escalated to their board. New Director of Ops (J. Farrow, warehousing background) now actively pushing for automated perimeter monitoring.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "swiftline-logistics",
+        "evidence_type": "stakeholder",
+        "claim": "The new Director of Operations, J. Farrow, is actively pushing for the adoption of automated perimeter monitoring.",
+        "signal": "positive",
+        "severity": "medium",
+        "source_file": "06_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "New Director of Ops (J. Farrow, warehousing background) now actively pushing for automated perimeter monitoring.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "swiftline-logistics",
+        "evidence_type": "opportunity",
+        "claim": "Rhea Kapoor is working on a proposal for Swiftline's board regarding automated perimeter monitoring at their hub.",
+        "signal": "positive",
+        "severity": "low",
+        "source_file": "06_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "Rhea to send scoping questionnaire, get site details (layout, power/network, existing camera coverage) for the affected hub, target getting a proposal in front of Swiftline's board within ~1 month.",
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "account_id": "vantage-protective",
+    "health": "Watch",
+    "health_reason": "The customer experienced a 28-hour telemetry reporting service outage, though no mission data was lost.",
+    "renewal_status": "No immediate risk detected",
+    "top_risks": [
+      "The customer experienced a 28-hour telemetry reporting service outage, though no mission data was lost.",
+      "Finance lead Charles Pattison expressed lack of understanding regarding the value of the service for the spend.",
+      "Potential operational risk exists if one supervisor manages three high-volume sites solo."
+    ],
+    "opportunities": [
+      "Vantage plans to deploy two additional docks pending paperwork."
+    ],
+    "next_actions": [
+      "Follow up on identified expansion or opportunity signals."
+    ],
+    "stakeholder_summary": "Finance lead Charles Pattison expressed lack of understanding regarding the value of the service for the spend.",
+    "usage_summary": "",
+    "evidence_ids": [],
+    "account_name": "Vantage Protective Services",
+    "crm_account_id": "ACC-03390",
+    "arr": 29400.0,
+    "category": "established",
+    "vertical": "Security",
+    "crm_health": "Healthy",
+    "crm_sentiment": "Positive",
+    "tier": "Enterprise",
+    "cs_owner": "Nadia Ferreira",
+    "se_owner": "Callum Reyes",
+    "evidence": [
+      {
+        "account_id": "vantage-protective",
+        "evidence_type": "product",
+        "claim": "The customer experienced a 28-hour telemetry reporting service outage, though no mission data was lost.",
+        "signal": "negative",
+        "severity": "medium",
+        "source_file": "08_support_tickets.md",
+        "source_date": null,
+        "source_type": "tickets",
+        "supporting_text": "Backend reporting service desynced for ~28 hours across the Vantage fleet. No mission data lost, purely a reporting-layer visibility gap.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "vantage-protective",
+        "evidence_type": "opportunity",
+        "claim": "Vantage plans to deploy two additional docks pending paperwork.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "07_renewal_and_expansion_table.md",
+        "source_date": null,
+        "source_type": "renewal",
+        "supporting_text": "2 additional dock deployments (this month / next month) | Committed, not yet invoiced",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "vantage-protective",
+        "evidence_type": "commercial",
+        "claim": "The customer is transitioning from monthly per-dock billing to quarterly consolidated invoicing.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "05_email_finance_rca_and_invoicing.md",
+        "source_date": null,
+        "source_type": "email",
+        "supporting_text": "Quarterly alignment sounds like the right first step, let's do that rather than waiting on the bigger contract restructuring.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "vantage-protective",
+        "evidence_type": "usage",
+        "claim": "Vantage maintains a high level of usage with over 1,000 flights per month.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "09_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "Vantage is honestly one of our heaviest-usage accounts across the whole portfolio right now — 1000+ flights last month.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "vantage-protective",
+        "evidence_type": "stakeholder",
+        "claim": "Finance lead Charles Pattison expressed lack of understanding regarding the value of the service for the spend.",
+        "signal": "negative",
+        "severity": "low",
+        "source_file": "05_email_finance_rca_and_invoicing.md",
+        "source_date": null,
+        "source_type": "email",
+        "supporting_text": "I've been on the invoice threads for about a year now but nobody's really walked me through what we're actually getting for the spend beyond the line-item description.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "vantage-protective",
+        "evidence_type": "risk",
+        "claim": "Potential operational risk exists if one supervisor manages three high-volume sites solo.",
+        "signal": "negative",
+        "severity": "medium",
+        "source_file": "03_transcript_field_supervisor_onboarding.md",
+        "source_date": "2026-06-09",
+        "source_type": "transcript",
+        "supporting_text": "Three sites of this volume on one person's plate is how things get missed.",
+        "confidence": 0.9
+      }
+    ]
+  },
+  {
+    "account_id": "walcross-materials",
+    "health": "Watch",
+    "health_reason": "Importing replacement parts and batteries to Mexico sites faces significant customs delays, creating a potential scaling bottleneck.",
+    "renewal_status": "No immediate risk detected",
+    "top_risks": [
+      "Importing replacement parts and batteries to Mexico sites faces significant customs delays, creating a potential scaling bottleneck."
+    ],
+    "opportunities": [
+      "Potential joint-venture cement site may be a separate contracting opportunity outside of the core Walcross fleet."
+    ],
+    "next_actions": [
+      "Follow up on identified expansion or opportunity signals."
+    ],
+    "stakeholder_summary": "Marcus Whitfield (VP of Operations) is the primary decision-maker and executive sponsor for the production rollout.; Elena Vidal is a key regional stakeholder for the Mexico-based sites and manages their specific budget and operational constraints.",
+    "usage_summary": "",
+    "evidence_ids": [],
+    "account_name": "Walcross Materials",
+    "crm_account_id": "ACC-01850",
+    "arr": 53246.0,
+    "category": "established",
+    "vertical": "Construction Materials / Cement & Aggregates",
+    "crm_health": "Healthy",
+    "crm_sentiment": "—",
+    "tier": "Enterprise",
+    "cs_owner": "Nivedita Huple",
+    "se_owner": "Pranjal Suyal",
+    "evidence": [
+      {
+        "account_id": "walcross-materials",
+        "evidence_type": "renewal",
+        "claim": "Four near-term dock subscriptions are proceeding with renewal regardless of the pending POC report outcome.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "02_renewal_subscription_table.md",
+        "source_date": null,
+        "source_type": "renewal",
+        "supporting_text": "Confirmed via email with Ricardo Beltran (Walcross) — proceed with renewing all four near-term subscriptions regardless of POC outcome",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "walcross-materials",
+        "evidence_type": "stakeholder",
+        "claim": "Marcus Whitfield (VP of Operations) is the primary decision-maker and executive sponsor for the production rollout.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "03_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "turns out Marcus Whitfield (VP Ops) personally sponsored this program and is the actual sign-off for production rollout",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "walcross-materials",
+        "evidence_type": "usage",
+        "claim": "The account currently has one of the highest usage volumes in the portfolio with over 1,300 flights at the flagship site.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "03_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "1,366 flights last month, that's one of our heaviest accounts anywhere.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "walcross-materials",
+        "evidence_type": "product",
+        "claim": "Importing replacement parts and batteries to Mexico sites faces significant customs delays, creating a potential scaling bottleneck.",
+        "signal": "negative",
+        "severity": "medium",
+        "source_file": "03_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "Customs lead time on parts/batteries is a real constraint she raised.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "walcross-materials",
+        "evidence_type": "opportunity",
+        "claim": "Potential joint-venture cement site may be a separate contracting opportunity outside of the core Walcross fleet.",
+        "signal": "neutral",
+        "severity": null,
+        "source_file": "03_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "Do not fold any JV usage into Walcross's renewal/ARR numbers until that's clarified — could be a different contracting entity entirely.",
+        "confidence": 0.9
+      },
+      {
+        "account_id": "walcross-materials",
+        "evidence_type": "relationship",
+        "claim": "There is a need to establish a more formal support structure for the anticipated fleet expansion to sixty-plus units.",
+        "signal": "neutral",
+        "severity": "medium",
+        "source_file": "04_transcript_vp_ops_rollout_review.md",
+        "source_date": "2026-06-18",
+        "source_type": "transcript",
+        "supporting_text": "Right now we've got a good relationship with Pranjal directly, but that doesn't scale to seventy units across five sites and two countries.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "walcross-materials",
+        "evidence_type": "commercial",
+        "claim": "Walcross requires a consolidated fleet-wide credit utilization schedule following the POC rollout decision.",
+        "signal": "neutral",
+        "severity": null,
+        "source_file": "03_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "Marcus wants one consolidated fleet-wide credit utilization schedule post-POC instead of the current invoice-by-invoice approach",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "walcross-materials",
+        "evidence_type": "stakeholder",
+        "claim": "Elena Vidal is a key regional stakeholder for the Mexico-based sites and manages their specific budget and operational constraints.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "03_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "Also now have Elena Vidal, regional ops lead for the three Mexico sites — she's been under-the-radar in our records but is clearly a real stakeholder.",
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "account_id": "whitecliff-vineyard",
+    "health": "Watch",
+    "health_reason": "The customer has not utilized the drone dock since the harvest period.",
+    "renewal_status": "No immediate risk detected",
+    "top_risks": [
+      "The customer has not utilized the drone dock since the harvest period.",
+      "The vineyard operations manager is not confident in performing mission planning independently."
+    ],
+    "opportunities": [],
+    "next_actions": [
+      "Continue regular customer engagement."
+    ],
+    "stakeholder_summary": "",
+    "usage_summary": "",
+    "evidence_ids": [],
+    "account_name": "Whitecliff Vineyard Estates",
+    "crm_account_id": "ACC-08150",
+    "arr": 2799.0,
+    "category": "renewal-focused",
+    "vertical": "Agriculture",
+    "crm_health": "Healthy",
+    "crm_sentiment": "— (never logged)",
+    "tier": "Enterprise",
+    "cs_owner": "Nivedita Huple",
+    "se_owner": "Pranjal Suyal",
+    "evidence": [
+      {
+        "account_id": "whitecliff-vineyard",
+        "evidence_type": "product",
+        "claim": "The customer used the drone dock for canopy and irrigation flights during the season, successfully identifying underwatering in block 4.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "02_internal_notes.md",
+        "source_date": null,
+        "source_type": "notes",
+        "supporting_text": "used the dock for canopy/irrigation flights mid-season, caught an underwatering issue in block 4",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "whitecliff-vineyard",
+        "evidence_type": "usage",
+        "claim": "The customer has not utilized the drone dock since the harvest period.",
+        "signal": "negative",
+        "severity": "low",
+        "source_file": "03_transcript_canopy_inspection_checkin.md",
+        "source_date": "2026-04-02",
+        "source_type": "transcript",
+        "supporting_text": "But since harvest wrapped we honestly haven't launched it. It's just sitting in the dock.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "whitecliff-vineyard",
+        "evidence_type": "product",
+        "claim": "The vineyard operations manager is not confident in performing mission planning independently.",
+        "signal": "negative",
+        "severity": "medium",
+        "source_file": "03_transcript_canopy_inspection_checkin.md",
+        "source_date": "2026-04-02",
+        "source_type": "transcript",
+        "supporting_text": "I never got fully comfortable planning missions myself. Whoever set it up initially isn't with us anymore, and I've just been eyeballing things on foot since.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "whitecliff-vineyard",
+        "evidence_type": "renewal",
+        "claim": "The customer has approved the subscription renewal for the upcoming period.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "05_email_thread_renewal_routing.md",
+        "source_date": null,
+        "source_type": "email",
+        "supporting_text": "he replied to my forward already, said to go ahead and renew.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "whitecliff-vineyard",
+        "evidence_type": "relationship",
+        "claim": "The account is low-touch and communication has been infrequent.",
+        "signal": "neutral",
+        "severity": null,
+        "source_file": "04_transcript_estate_relationship_call.md",
+        "source_date": "2026-07-28",
+        "source_type": "transcript",
+        "supporting_text": "I'll be honest, when I pulled up the account I realized I couldn't remember the last time we'd actually spoken. Looks like it's been the better part of a year.",
+        "confidence": 1.0
+      },
+      {
+        "account_id": "whitecliff-vineyard",
+        "evidence_type": "commercial",
+        "claim": "The client views the subscription as a stable, low-cost operational line item.",
+        "signal": "positive",
+        "severity": null,
+        "source_file": "04_transcript_estate_relationship_call.md",
+        "source_date": "2026-07-28",
+        "source_type": "transcript",
+        "supporting_text": "As long as it doesn't jump a lot we're not going to push back on it.",
+        "confidence": 1.0
+      }
+    ]
+  }
+]
