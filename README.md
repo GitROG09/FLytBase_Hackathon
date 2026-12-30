@@ -124,13 +124,11 @@ Each evidence item contains:
 - Source type
 
 ### 5. Evidence Grounding
-The system does not blindly trust an LLM-generated claim.
-Supporting text is checked against the original customer documents.
-The system attempts to locate the supporting text in the stored source material before accepting it as usable evidence.
+The system does not blindly trust an LLM-generated claim. The evidence validator checks that each non-empty supporting-text string appears in the source document (case-insensitive exact substring matching). During batch processing, the application locates the source document containing that text and attaches source metadata. This is a useful provenance check, but it is not semantic entailment: a quoted passage can exist in a document without fully proving the generated claim.
 This provides a source-grounded intelligence layer rather than an unsupported AI summary.
 
 ### 6. Account Reasoning
-Evidence is passed into an account reasoning layer that produces structured account intelligence:
+Validated evidence is passed into a deterministic, rule-based account reasoner (not another LLM call). The current rules classify an account as `At Risk` when at least one negative high-severity item exists, `Watch` when negative evidence exists without a high-severity item, and otherwise `Healthy`. This is a simple demo heuristic, not a calibrated customer-health model. It produces structured account intelligence:
 - AI health
 - Health reason
 - Renewal status
@@ -143,13 +141,14 @@ Evidence is passed into an account reasoning layer that produces structured acco
 This separates evidence extraction from business reasoning.
 
 ### 7. Portfolio Intelligence
-The system processes the available Book of Business and produces account-level intelligence.
-Current processed portfolio:
-- 14 accounts
-- $222,226 total ARR
+The hackathon demo dataset contains a processed portfolio snapshot of:
+- 14 demo accounts
+- $222,226 total ARR represented in the demo data
+
+These figures describe the supplied/demo Book of Business dataset, not real customer adoption, production revenue, or independently verified business results.
 
 ### 8. Interactive Streamlit Dashboard
-The deployed dashboard provides:
+The deployed dashboard reads the generated `data/account_intelligence.json` snapshot and provides:
 - Portfolio KPIs
 - Priority account list
 - AI health
@@ -162,7 +161,7 @@ The deployed dashboard provides:
 - Stakeholder information
 - Renewal status
 - Evidence and source grounding
-- Account explanation / question interface
+- Guided account explainer for common risk, health, action, and opportunity questions
 
 ---
 
@@ -302,7 +301,9 @@ FLytBase_Hackathon/
    pip install -r requirements.txt
    ```
 4. **Configure environment variables**
-   Create a `.env` file for local development.
+   Create a `.env` file for local development. The backend integration requires FlytBase MCP URL/token, Gemini credentials, and PostgreSQL connection settings as applicable to the workflow. Do not commit secrets.
+
+   **Dependency note:** this repository snapshot does not contain a root `requirements.txt`, although the commands below refer to one. The documented `pip install -r requirements.txt` command will therefore fail until a dependency manifest is added. Check backend imports and dependency versions before creating one.
    Do not commit API keys or database credentials to GitHub.
    Required credentials include the Gemini API key and PostgreSQL connection information used by the backend.
 5. **Initialize the database**
@@ -323,6 +324,17 @@ FLytBase_Hackathon/
 
 ---
 
+## Implementation notes and trust boundaries
+
+The repository separates four responsibilities:
+
+1. **Ingestion:** an MCP client retrieves account, document, and usage data. The sync service normalizes records, hashes document content with SHA-256, classifies documents as new/changed/unchanged, and marks removed documents unavailable.
+2. **Persistence:** PostgreSQL stores account, document, and usage records. Document content and hashes support later comparison and processing.
+3. **Intelligence generation:** Gemini extracts structured claims and quoted supporting text. Pydantic validates the response schema. The grounding validator checks exact quoted-text presence; the batch processor attaches source filename/date/type metadata. A deterministic reasoner then derives a basic health label and suggested next steps from evidence signals.
+4. **Presentation:** Streamlit reads the generated JSON snapshot and renders portfolio/account views. The current account-question control routes a few keyword categories to precomputed content; it does not invoke Gemini at question time.
+
+This is an intentionally bounded hackathon prototype. A production version would need stronger semantic claim verification, calibrated health scoring, refresh orchestration, authentication/authorization, auditability, privacy controls, and evaluation against real outcomes.
+
 ## 🔐 Security
 
 Secrets are intentionally excluded from the repository.
@@ -339,7 +351,7 @@ Use environment variables or deployment secrets for credentials.
 
 ## 📊 Validation
 
-The implementation was tested incrementally through:
+The project README records incremental checks of the following workflows (these are project-reported validation steps, not an independent reproduction of every integration):
 - MCP connectivity
 - MCP tool discovery
 - Account retrieval
@@ -419,13 +431,19 @@ A conventional LLM workflow might look like:
 Our workflow is:
 `Documents` → `Structured Evidence` → `Grounding` → `Reasoning` → `Actionable Intelligence`
 
-The second approach makes it easier for a Customer Success manager to verify why an account was classified as requiring attention.
+The second approach makes it easier for a Customer Success manager to inspect the quoted source passage behind an extracted claim. Exact-text grounding improves traceability but does not independently establish that the claim is a correct interpretation.
 
 ---
 
 ## 🚧 Current Limitations
 
-The current hackathon implementation focuses on demonstrating the core intelligence workflow.
+The current hackathon implementation demonstrates an evidence-extraction and account-intelligence workflow. Important boundaries:
+- Evidence grounding is case-insensitive exact-substring matching, not semantic verification of whether the quote entails the claim.
+- Account health is determined by simple deterministic severity/signal rules; it is not calibrated against churn or renewal outcomes.
+- The dashboard loads a pre-generated JSON snapshot. It is not a live, continuously synchronized MCP/Gemini application at page-interaction time.
+- The dashboard's account question field uses keyword routing over precomputed fields; it is not an open-ended conversational assistant.
+- The 14-account / $222,226 figures are demo dataset values, not real customer or commercial outcomes.
+- The root README's setup command references a `requirements.txt` file that is not present in this repository snapshot.
 Some areas can be further developed for production use:
 - Continuous background synchronization
 - More advanced health scoring
